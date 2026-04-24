@@ -164,7 +164,7 @@ build_container() {
   "
   
   # Create the container using the original script
-  bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/misc/create_lxc.sh)" $?
+  bash -c "$(curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/f979dd22777bf304e8c36d0362f913afe0bf7017/misc/create_lxc.sh)" $?
 
   # Wait for container to be fully started and ready
   msg_info "Starting LXC Container"
